@@ -73,7 +73,7 @@ To run the demo, a device running Android 5.0 ( API 21) or higher is required.
 ###   step 2) Optimization     
 
     1.	Remove unnecessary nodes  ( DOJumpShot/Retrain/inceptionv3_retrain.py )
-![remove node](https://user-images.githubusercontent.com/33215256/85279384-4d7dcf80-b4c1-11ea-8621-cabd2ccb05ba.png)
+![remove node](https://user-images.githubusercontent.com/33215256/85279384-4d7dcf80-b4c1-11ea-8621-cabd2ccb05ba.png){: width="100" height="100"}
 <br></br>
 <br></br>
 
