@@ -43,7 +43,7 @@ Camera 2 API: https://github.com/googlearchive/android-Camera2Basic
 
 ````
 <br></br>
-![remove node](https://user-images.githubusercontent.com/33215256/85279384-4d7dcf80-b4c1-11ea-8621-cabd2ccb05ba.png)
+
 > _<h2>Installation</h2>_
 
 ````
@@ -58,7 +58,6 @@ To run the demo, a device running Android 5.0 ( API 21) or higher is required.
 
 > _<h2>Code Example</h2>_
 
-````
  step1) Retrain     -> DOJumpShot/Retrain/inceptionv3_retrain.py
     - Number of images: 2800
     - Training steps: 4000
@@ -69,7 +68,6 @@ To run the demo, a device running Android 5.0 ( API 21) or higher is required.
     - Test batch size: entire test set
     - Validation batch size: 100
 
-![remove node](https://user-images.githubusercontent.com/33215256/85279384-4d7dcf80-b4c1-11ea-8621-cabd2ccb05ba.png)
 
  step2) Optimization     
     1.	Remove unnecessary nodes       -> DOJumpShot/Retrain/inceptionv3_retrain.py
