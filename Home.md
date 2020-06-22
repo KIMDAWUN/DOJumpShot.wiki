@@ -2,7 +2,7 @@
 # DOJumpShot! 
 ***
 
-> _<h2> Project Title</h2>_
+> _<h2>JUMPSHOT DETECTION</h2>_
 ```
 
 - Camera application to take jumping photos using mobile deep learning technique.
