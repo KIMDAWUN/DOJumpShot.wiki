@@ -43,7 +43,7 @@ Camera 2 API: https://github.com/googlearchive/android-Camera2Basic
 
 ````
 <br></br>
-
+![remove node](https://user-images.githubusercontent.com/33215256/85279384-4d7dcf80-b4c1-11ea-8621-cabd2ccb05ba.png)
 > _<h2>Installation</h2>_
 
 ````
