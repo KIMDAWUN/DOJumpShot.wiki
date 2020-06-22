@@ -56,4 +56,16 @@ To run the demo, a device running Android 5.0 ( API 21) or higher is required.
 ````
 <br></br>
 
+> _<h2>How it works</h2>_
+
+````
+Just press the ‘Picture’ button – application will keep checking the threshold value.
+
+If jump accuracy exceeds the value of threshold, take a picture automatically. (Threshold: 0.9)
+
+Taken photos will be saved in your gallery folder named ‘DOJumpShot’.
+
+
+````
+<br></br>
 
