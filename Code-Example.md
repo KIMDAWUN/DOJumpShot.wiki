@@ -1,4 +1,3 @@
-> _<h2>Code Example</h2>_
 
 ###   step 1) Retrain  ( DOJumpShot/Retrain/inceptionv3_retrain.py )
 
