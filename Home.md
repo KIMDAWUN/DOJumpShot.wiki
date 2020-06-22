@@ -58,7 +58,7 @@ To run the demo, a device running Android 5.0 ( API 21) or higher is required.
 
 > _<h2>Code Example</h2>_
 
- step1) Retrain     -> DOJumpShot/Retrain/inceptionv3_retrain.py<br></br>
+ step1) Retrain     (DOJumpShot/Retrain/inceptionv3_retrain.py)<br></br>
     - Number of images: 2800<br></br>
     - Training steps: 4000<br></br>
     - Learning rate: 0.01<br></br>
@@ -67,22 +67,23 @@ To run the demo, a device running Android 5.0 ( API 21) or higher is required.
     - Train batch size: 100<br></br>
     - Test batch size: entire test set<br></br>
     - Validation batch size: 100<br></br>
-
-
- step2) Optimization     
-    1.	Remove unnecessary nodes       -> DOJumpShot/Retrain/inceptionv3_retrain.py<br></br>
-![remove node](https://user-images.githubusercontent.com/33215256/85279384-4d7dcf80-b4c1-11ea-8621-cabd2ccb05ba.png)
-
 <br></br>
-    2.	Convert into TFLite            -> DOJumpShot/Retrain/inceptionv3_retrain.py<br></br>
+
+ step2) Optimization     <br></br>
+    1.	Remove unnecessary nodes       (DOJumpShot/Retrain/inceptionv3_retrain.py)<br></br>
+![remove node](https://user-images.githubusercontent.com/33215256/85279384-4d7dcf80-b4c1-11ea-8621-cabd2ccb05ba.png)
+<br></br>
+<br></br>
+    2.	Convert into TFLite            (DOJumpShot/Retrain/inceptionv3_retrain.py)<br></br>
 ![convert tflite](https://user-images.githubusercontent.com/33215256/85277923-2cb47a80-b4bf-11ea-8a72-9dc9da4011b9.png)
-
-
- step3) Integrating deep learning model into Android Studio
-    1.	Upload the mobilenet_v2_2800.lite and label.txt created as a result of retrain and optimization.
-    2.	Classifies a frame from the preview stream
+<br></br>
+<br></br>
+ step3) Integrating deep learning model into Android Studio<br></br>
+    1.	Upload the mobilenet_v2_2800.lite and label.txt created as a result of retrain and optimization.<br></br>
+    2.	Classifies a frame from the preview stream<br></br>
 ![classifies a frame from the preview stream](https://user-images.githubusercontent.com/33215256/85278439-ef9cb800-b4bf-11ea-86c1-848bcf07d0be.PNG)
-    3.	If jump accuracy exceeds the value of threshold, take a picture automatically. (Threshold: 0.9)
+<br></br>
+    3.	If jump accuracy exceeds the value of threshold, take a picture automatically. (Threshold: 0.9)<br></br>
 ![threshold가 0 9이상이면 자동촬영](https://user-images.githubusercontent.com/33215256/85279179-f7109100-b4c0-11ea-9b73-090dcf2c14bc.PNG)
-
+<br></br>
 
