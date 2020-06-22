@@ -58,7 +58,7 @@ To run the demo, a device running Android 5.0 ( API 21) or higher is required.
 
 > _<h2>Code Example</h2>_
 
-##   step1) Retrain  ###### ( DOJumpShot/Retrain/inceptionv3_retrain.py )
+##   step1) Retrain  ( DOJumpShot/Retrain/inceptionv3_retrain.py )
 
     - Number of images: 2800<br></br>
     - Training steps: 4000<br></br>
