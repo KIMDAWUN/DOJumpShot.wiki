@@ -58,7 +58,7 @@ To run the demo, a device running Android 5.0 ( API 21) or higher is required.
 
 > _<h2>Code Example</h2>_
 
- step1) Retrain     (DOJumpShot/Retrain/inceptionv3_retrain.py)<br></br>
+ step1) Retrain  ( DOJumpShot/Retrain/inceptionv3_retrain.py )
 
     - Number of images: 2800<br></br>
     - Training steps: 4000<br></br>
@@ -72,12 +72,12 @@ To run the demo, a device running Android 5.0 ( API 21) or higher is required.
 
  step2) Optimization     <br></br>
 
-    1.	Remove unnecessary nodes       (DOJumpShot/Retrain/inceptionv3_retrain.py)<br></br>
+    1.	Remove unnecessary nodes  ( DOJumpShot/Retrain/inceptionv3_retrain.py )
 ![remove node](https://user-images.githubusercontent.com/33215256/85279384-4d7dcf80-b4c1-11ea-8621-cabd2ccb05ba.png)
 <br></br>
 <br></br>
 
-    2.	Convert into TFLite            (DOJumpShot/Retrain/inceptionv3_retrain.py)<br></br>
+    2.	Convert into TFLite  ( DOJumpShot/Retrain/inceptionv3_retrain.py )
 ![convert tflite](https://user-images.githubusercontent.com/33215256/85277923-2cb47a80-b4bf-11ea-8a72-9dc9da4011b9.png)
 <br></br>
 <br></br>
