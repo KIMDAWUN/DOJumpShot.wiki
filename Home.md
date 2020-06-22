@@ -82,6 +82,7 @@ To run the demo, a device running Android 5.0 ( API 21) or higher is required.
 <br></br>
 <br></br>
 
+
 ###   step 3) Integrating deep learning model into Android Studio
 
     1. Upload the mobilenet_v2_2800.lite and label.txt created as a result of retrain and optimization.
