@@ -15,9 +15,12 @@
 ````
 
 IT is An example Android application using TensorFLow Lite. 
-The demo is a sample camera app that classifies images continuously using either a quantized Mobilenet model.
-The demo app classifies frames in real-time, displaying the top most probable classifications. It also displays the time taken to detect the object.
-As a result of classify, if the jump shot is more than 80%, it is automatically pictured and saved as an album automatically.
+
+This is a camera app that classifies images continuously using either a quantized Mobilenet model.
+
+The app classifies frames in real-time, displaying the top most probable classifications. It also displays the time taken to detect the object.
+
+As a result of classify, if the jump shot is more than 90%, it is automatically pictured and saved as an album automatically.
 
 
 ````
