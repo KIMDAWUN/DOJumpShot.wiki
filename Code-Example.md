@@ -20,7 +20,7 @@
     2. Convert into TFLite 
 ![convert tflite](https://user-images.githubusercontent.com/33215256/85277923-2cb47a80-b4bf-11ea-8a72-9dc9da4011b9.png)
 
-
+<br></br>
 
 ###   step 3) Integrating deep learning model into Android Studio
 
