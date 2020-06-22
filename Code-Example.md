@@ -10,7 +10,7 @@
     - Test batch size: entire test set
     - Validation batch size: 100
 
-
+<br></br>
 ###   step 2) Optimization     
 
     1. Remove unnecessary nodes  ( DOJumpShot/Retrain/strip_unused.py )
