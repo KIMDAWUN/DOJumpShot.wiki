@@ -58,7 +58,7 @@ To run the demo, a device running Android 5.0 ( API 21) or higher is required.
 
 > _<h2>Code Example</h2>_
 
-##   step1) Retrain  ( DOJumpShot/Retrain/inceptionv3_retrain.py )
+###   step 1) Retrain  ( DOJumpShot/Retrain/inceptionv3_retrain.py )
 
     - Number of images: 2800<br></br>
     - Training steps: 4000<br></br>
@@ -70,7 +70,7 @@ To run the demo, a device running Android 5.0 ( API 21) or higher is required.
     - Validation batch size: 100<br></br>
 <br></br>
 
-##   step2) Optimization     <br></br>
+###   step 2) Optimization     
 
     1.	Remove unnecessary nodes  ( DOJumpShot/Retrain/inceptionv3_retrain.py )
 ![remove node](https://user-images.githubusercontent.com/33215256/85279384-4d7dcf80-b4c1-11ea-8621-cabd2ccb05ba.png)
@@ -82,7 +82,7 @@ To run the demo, a device running Android 5.0 ( API 21) or higher is required.
 <br></br>
 <br></br>
 
-##   step3) Integrating deep learning model into Android Studio<br></br>
+###   step 3) Integrating deep learning model into Android Studio
 
     1. Upload the mobilenet_v2_2800.lite and label.txt created as a result of retrain and optimization.
 
