@@ -15,27 +15,17 @@
 
 ````
 
-IT is An example Android application using TensorFLow Lite. 
-
-This is a camera app that classifies images continuously using either a quantized Mobilenet model.
-
-The app classifies frames in real-time, displaying the top most probable classifications. It also displays the time taken to detect the object.
-
-As a result of classify, if the jump shot is more than 90%, it is automatically pictured and saved as an album automatically.
+We did not plan the model from scratch, but created the model through transfer learning from a previously trained model.
 
 
 ````
 <br></br>
 
-> _<h2>Tech/framework used</h2>_
+> _<h2>MODEL: FINE-TUNING PROCESS</h2>_
 
-````
-TensorFlow Lite -> Mobile Deep Learning Tool
-TensorFlow Hub -> Deep Learning Models & Datasets Platform
-Android Studio -> Mobile Application IDE
-Camera2API -> Android camera API
+![3](https://user-images.githubusercontent.com/33215256/86013294-f3997e80-ba59-11ea-81aa-8bf11a7775d7.PNG)
 
-````
+
 <br></br>
 
 > _<h2>API Reference</h2>_
