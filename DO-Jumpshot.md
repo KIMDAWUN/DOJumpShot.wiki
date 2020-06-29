@@ -3,7 +3,6 @@
 ***
 
 > _<h2>JUMPSHOT DETECTION</h2>_
-```
 
 ![DOJumpshot_intro](https://user-images.githubusercontent.com/33215256/86012747-4f173c80-ba59-11ea-805e-d0c611c36ed0.PNG)
 
