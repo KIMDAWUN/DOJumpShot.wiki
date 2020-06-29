@@ -7,10 +7,11 @@
 ![DOJumpshot_intro](https://user-images.githubusercontent.com/33215256/86012747-4f173c80-ba59-11ea-805e-d0c611c36ed0.PNG)
 
 
-```
 <br></br>
 
-> _<h2>Project Outline</h2>_
+> _<h2>MODEL: TRANSFER LEARNING</h2>_
+
+![2](https://user-images.githubusercontent.com/33215256/86012885-7968fa00-ba59-11ea-94a6-d4ff486d265d.PNG)
 
 ````
 
